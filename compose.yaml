@@ -1,0 +1,14 @@
+services:
+  dashboard:
+    build: .
+    ports:
+      - "127.0.0.1:${PORT:-8180}:8000"
+    volumes:
+      - ledger:/app/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/report')"]
+      interval: 10s
+      timeout: 4s
+      retries: 4
+volumes:
+  ledger:

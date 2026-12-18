@@ -1,0 +1,17 @@
+data/
+.venv/
+.idea/
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+.DS_Store
+.env
+
+frontend/node_modules
+frontend/dist
+backend/__pycache__
+.git
+docs/
+
+.ruff_cache/
